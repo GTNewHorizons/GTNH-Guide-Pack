@@ -27,7 +27,9 @@ date: 2026-05-27
 > 共墙：由于它现在属于 GT 多方块，因此可以共墙摆放
 
 ## 搭建
-<Color id="GREEN">焦炉</Color> 是一个中空立方体，外壳由 <Color id="GREEN">焦炉砖块</Color> 构成，并在其中一侧放置控制器。你可以直接通过控制器界面手动操作 <Color id="GREEN">焦炉</Color>，也可以使用 <Color id="RED">焦炉仓</Color> <ItemImage id="gregtech:gt.blockmachines:237"/> 来自动输入原料和导出产物。<Color id="RED">焦炉仓</Color> 可以替换结构中任意位置的任意一块焦炉砖块，并有三种模式可切换：输入、物品输出和流体输出。用螺丝刀右键仓室可切换模式，用扳手右键可旋转朝向。焦炉仓本身没有内部库存，因此破坏它时不会掉物，也不会虚空流体，只有控制器会这样。使用 <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> 可以查看或搭建结构。
+<Color id="GREEN">焦炉</Color> 是一个中空立方体，外壳由 <Color id="GREEN">焦炉砖块</Color> 构成，并在其中一侧放置控制器。你可以直接通过控制器界面手动操作 <Color id="GREEN">焦炉</Color>，也可以使用 <Color id="RED">焦炉仓</Color> <ItemImage id="gregtech:gt.blockmachines:237"/> 来自动输入原料和导出产物。焦炉仓可以替换结构中的任意一块焦炉砖块。使用 <ItemLink id="structurelib:item.structurelib.constructableTrigger"/><ItemImage id="structurelib:item.structurelib.constructableTrigger"/> 可以查看或搭建结构。
+
+右键焦炉仓可打开其独立界面。物品输入或物品输出模式下，界面显示一个物品槽。流体输出模式下，界面显示容量为 8,000 L 的缓冲罐。用螺丝刀右键焦炉仓可循环切换模式。每次切换都会掉落仓内的物品，并销毁其中的流体。用扳手可调整焦炉仓的朝向。
 
 若一台 <Color id="GREEN">焦炉</Color> 安装 3 个仓室，则总共需要 114 个焦炉砖块（按锭计）、54 个铁和 18 个青铜。制作这些砖块本身还需要 190 个沙子、114 个黏土，以及木制模具 38 次耐久。尽管如此，仍强烈建议你在前期多备一些材料，方便额外再搭几台焦炉。
 
@@ -61,12 +63,14 @@ date: 2026-05-27
 
 
 ## 杂酚油
-<Color id="GREEN">杂酚油</Color> 是几乎所有焦炉配方都会产出的副产物。你可以用桶、流体单元、匠魂焦黑容器、超级储罐等方式手动取出杂酚油，也可以通过连接在焦炉仓上的流体管道实现自动抽取。储存方面，则可以使用 Railcraft 蓄水器、超级储罐或任何其他流体储罐。杂酚油既能在原版熔炉、Railcraft 锅炉、大型锅炉等多种设备中作为燃料，也能高效制作火把，或进一步蒸馏成润滑油。
+<Color id="GREEN">杂酚油</Color> 是几乎所有焦炉配方都会产出的副产物。你可以用桶、流体单元、匠魂焦黑容器、超级储罐等方式手动取出杂酚油，也可以把流体管道接到处于流体输出模式的焦炉仓正面，实现自动输出。储存方面，则可以使用 Railcraft 蓄水器、超级储罐或任何其他流体储罐。杂酚油既能在原版熔炉、Railcraft 锅炉、大型锅炉等多种设备中作为燃料，也能高效制作火把，或进一步蒸馏成润滑油。
 
 当内部没有足够空间继续容纳杂酚油或木炭/焦炭时，焦炉会自动停机。因此你必须定期清空它，机器才能持续运行。这既可以手动完成，也可以自动化，后文会给出自动化示例。若只是想立刻把杂酚油清掉，也可以直接拆掉再重新放置控制器。
 
 # 自动化
-借助焦炉仓，<Color id="GREEN">焦炉</Color> 可以做到完全自动化，如下方示例所示。焦炉仓不会从相邻容器中主动拉取物品，但会主动向外推出，因此真正需要的通常只是一只漏斗，或一个传送带模块。如果你用的是后者，请把传送带模块设为 <Color id="GREEN">IMPORT</Color>，因为它大概率接在物品管道上，而不是直接连在库存方块上。
+- **物品输入**通过焦炉仓的正面接收物品，可用漏斗或传送带模块供料。
+- **物品输出**需要从焦炉仓的正面取出物品。下方示例将焦炉仓放在炉体底层，正面朝下，由正下方的漏斗抽取物品并送入箱子。
+- **流体输出**会从焦炉仓的正面将杂酚油推入相连的流体管道或储罐，速率最高为 1,000 L/s。
 
 <GameScene width="420" height="280" zoom={3} interactive={true}>
   <ImportStructure src="../assets/reworks/coke_oven.snbt" />
