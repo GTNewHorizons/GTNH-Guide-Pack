@@ -142,7 +142,7 @@ The <Color id="GREEN">Nanoprecision Wire Tracer</Color> processes wire CCs. This
 - 46 <ItemLink id="gregtech:gt.blockcasings12:2"/><ItemImage id="gregtech:gt.blockcasings12:2"/>
 - 28 <ItemLink id="gregtech:gt.blockcasings12:1"/><ItemImage id="gregtech:gt.blockcasings12:1"/>
 - 25 <ItemLink id="gregtech:gt.blockglass1:8"/><ItemImage id="gregtech:gt.blockglass1:8"/>
-- 20 <ItemLink id="ml:Longasssuperconductornameforuhvwire:frameGt"/><ItemImage id="ml:Longasssuperconductornameforuhvwire:frameGt"/>
+- 20 <ItemLink id="ml:SuperconductorUHVBase:frameGt"/><ItemImage id="ml:SuperconductorUHVBase:frameGt"/>
 - 0+ <ItemLink id="gregtech:gt.blockmachines:9501"/> (any base interface casing) <ItemImage id="gregtech:gt.blockmachines:9501"/>
 - 0+ <ItemLink id="gregtech:gt.blockmachines:9502"/> (any base interface casing) <ItemImage id="gregtech:gt.blockmachines:9502"/>
 

@@ -128,7 +128,7 @@ date: 2026-05-25
 - 36 个 <ItemLink id="gregtech:gt.foundrycasings:9" /><ItemImage id="gregtech:gt.foundrycasings:9"/>
 - 20 个 <ItemLink id="gregtech:gt.blockcasings8:14" /> <ItemImage id="gregtech:gt.blockcasings8:14" />
 - 19 个 <ItemLink id="miscutils:gtplusplus.blockcasings.3:10"/><ItemImage id="miscutils:gtplusplus.blockcasings.3:10" />
-- 16 个 <ItemLink id="ml:Longasssuperconductornameforuhvwire:sheetmetal" /><ItemImage id="ml:Longasssuperconductornameforuhvwire:sheetmetal"/>
+- 16 个 <ItemLink id="ml:SuperconductorUHVBase:sheetmetal" /><ItemImage id="ml:SuperconductorUHVBase:sheetmetal"/>
 - 1 个输入仓（任意凛冰机械方块） <ItemImage id="gregtech:gt.blockmachines:50" />
 
 ## 日耀投射强化 <ItemImage id="gregtech:gt.foundrycasings:7" />

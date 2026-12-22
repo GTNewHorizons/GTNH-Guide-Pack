@@ -143,7 +143,7 @@ VCI 和 VCO 每个都能同时容纳最多 16 种不同物品堆，但总容量�
 - 46 个 <ItemLink id="gregtech:gt.blockcasings12:2"/><ItemImage id="gregtech:gt.blockcasings12:2"/>
 - 28 个 <ItemLink id="gregtech:gt.blockcasings12:1"/><ItemImage id="gregtech:gt.blockcasings12:1"/>
 - 25 个 <ItemLink id="gregtech:gt.blockglass1:8"/><ItemImage id="gregtech:gt.blockglass1:8"/>
-- 20 个 <ItemLink id="ml:Longasssuperconductornameforuhvwire:frameGt"/><ItemImage id="ml:Longasssuperconductornameforuhvwire:frameGt"/>
+- 20 个 <ItemLink id="ml:SuperconductorUHVBase:frameGt"/><ItemImage id="ml:SuperconductorUHVBase:frameGt"/>
 - 0+ 个 <ItemLink id="gregtech:gt.blockmachines:9501"/>（任意底部接口机械方块） <ItemImage id="gregtech:gt.blockmachines:9501"/>
 - 0+ 个 <ItemLink id="gregtech:gt.blockmachines:9502"/>（任意底部接口机械方块） <ItemImage id="gregtech:gt.blockmachines:9502"/>
 

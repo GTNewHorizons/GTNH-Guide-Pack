@@ -125,7 +125,7 @@ The HC module (UIV) consumes coolant while the machine is running to increase th
 - 36 <ItemLink id="gregtech:gt.foundrycasings:9" /><ItemImage id="gregtech:gt.foundrycasings:9"/>
 - 20 <ItemLink id="gregtech:gt.blockcasings8:14" /> <ItemImage id="gregtech:gt.blockcasings8:14" />
 - 19 <ItemLink id="miscutils:gtplusplus.blockcasings.3:10"/><ItemImage id="miscutils:gtplusplus.blockcasings.3:10" />
-- 16 <ItemLink id="ml:Longasssuperconductornameforuhvwire:sheetmetal" /><ItemImage id="ml:Longasssuperconductornameforuhvwire:sheetmetal"/>
+- 16 <ItemLink id="ml:SuperconductorUHVBase:sheetmetal" /><ItemImage id="ml:SuperconductorUHVBase:sheetmetal"/>
 - 1 Input Hatch (any cryogenic casing) <ItemImage id="gregtech:gt.blockmachines:70" />
 
 ## Heliocast Reinforcement <ItemImage id="gregtech:gt.foundrycasings:7" />
