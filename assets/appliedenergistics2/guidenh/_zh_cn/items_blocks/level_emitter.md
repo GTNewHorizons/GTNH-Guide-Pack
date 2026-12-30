@@ -23,7 +23,7 @@ item_ids:
 
 它们是[线缆子部件](../ae2_mechanics/cables_subparts.md)。
 
-和其他[设备](../ae2_mechanics/devices.md)不同，标准发信器*不*需要[频道](../ae2_mechanics/channels.md)。
+和其他[设备](../ae2_mechanics/devices.md)一样，标准发信器需要[频道](../ae2_mechanics/channels.md)。
 
 ## 设置
 
