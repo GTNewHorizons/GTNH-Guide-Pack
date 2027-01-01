@@ -26,6 +26,6 @@ changelog.reworks.coke_oven.ponder.text.automation_setup=借助一些新加入�
 changelog.reworks.coke_oven.ponder.label.inputs=输入
 changelog.reworks.coke_oven.ponder.text.inputs=可以用漏斗或传送带把输入物品送进其中一个焦炉仓。
 changelog.reworks.coke_oven.ponder.label.item_outputs=物品输出自动化
-changelog.reworks.coke_oven.ponder.text.item_outputs=物品可以导出到储存区。焦炉仓会自动把物品推入管道！
+changelog.reworks.coke_oven.ponder.text.item_outputs=漏斗从正面朝下的物品输出仓取出物品，并送入下方的箱子。
 changelog.reworks.coke_oven.ponder.label.fluid_outputs=流体输出自动化
 changelog.reworks.coke_oven.ponder.text.fluid_outputs=只要接上管道，杂酚油就可以通过另一个焦炉仓抽出。
